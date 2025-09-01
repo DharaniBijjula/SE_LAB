@@ -1,0 +1,2 @@
+task 1: initialise git hub repo and git bash lo
+task 2: git commands in mutli foldr file structure
